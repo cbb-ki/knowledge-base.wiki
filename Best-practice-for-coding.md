@@ -1,0 +1,1 @@
+Advice for best practice when coding. 
